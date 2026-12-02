@@ -43,7 +43,7 @@ export const featured = [
       'Complaints, amenity booking, polls, notices and emergency alerts',
       'Role-based access with ASP.NET Core Identity',
     ],
-    live: 'https://smartsociety.runasp.net/',
+    live: 'http://smartsociety.runasp.net/',
     code: GH + 'SmartSociety',
     img: '/assets/smartsociety.jpg',
     map: [
