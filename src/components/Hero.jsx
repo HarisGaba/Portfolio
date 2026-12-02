@@ -33,14 +33,14 @@ export default function Hero() {
               </Frame>
             </div>
             <div className="stack-front">
-              <Frame url="usmaniajewellers.com">
-                <div className="frame-shot"><img src="/assets/usmaniajewellers.jpg" alt="Usmania Jewellers React storefront" /></div>
+              <Frame url="smartsociety.runasp.net">
+                <div className="frame-shot"><img src="/assets/smartsociety-dashboard.jpg" alt="SmartSociety admin dashboard" /></div>
               </Frame>
             </div>
           </div>
           <figcaption className="hero-caption">
-            <span>Recent client work: <b>Usmania Jewellers</b> and <b>Bait Al Misk</b></span>
-            <a className="text-link" href="#websites">All websites</a>
+            <span>Recent work: <b>SmartSociety</b> and <b>Bait Al Misk</b></span>
+            <a className="text-link" href="#smartsociety">See projects</a>
           </figcaption>
         </figure>
       </div>

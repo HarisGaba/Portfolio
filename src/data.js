@@ -43,7 +43,9 @@ export const featured = [
       'Complaints, amenity booking, polls, notices and emergency alerts',
       'Role-based access with ASP.NET Core Identity',
     ],
+    live: 'https://smartsociety.runasp.net/',
     code: GH + 'SmartSociety',
+    img: '/assets/smartsociety.jpg',
     map: [
       { title: 'Admin', items: ['Flats & residents', 'Bills', 'Notices & polls', 'Staff'] },
       { title: 'Resident', items: ['Pay bills', 'Register visitors', 'Book amenities', 'Complaints'] },
@@ -72,10 +74,9 @@ export const featured = [
   },
 ]
 
-export const siteFilters = ['All', 'Shopify & WordPress', 'HTML & CSS', 'React', 'PHP & MySQL']
+export const siteFilters = ['All', 'Shopify & WordPress', 'HTML & CSS', 'PHP & MySQL']
 
 export const websites = [
-  { name: 'Usmania Jewellers', type: 'React', note: 'Jewellery storefront', url: 'https://usmaniajewellers.com/', img: '/assets/usmaniajewellers.jpg' },
   { name: 'Bait Al Misk', type: 'Shopify & WordPress', note: 'Shopify fragrance store', url: 'https://baitalmisk.com/', img: '/assets/baitalmisk.jpg' },
   { name: 'National Dry Cleaners', type: 'Shopify & WordPress', note: 'WordPress service business', url: 'https://nationaldrycleaners.ca/', img: '/assets/national-drycleaners.jpg' },
   { name: 'Nakhal Foods', type: 'Shopify & WordPress', note: 'Spice brand store', url: 'https://nakhalfoods.com/', img: '/assets/nakhalfoods.jpg' },

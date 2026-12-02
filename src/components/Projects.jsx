@@ -1,4 +1,3 @@
-import { Github } from './BrandIcons'
 import { Check, ExternalLink, LayoutDashboard, User, ShieldCheck, Wrench, Store } from 'lucide-react'
 import { featured } from '../data'
 import Frame from './Frame'
@@ -58,8 +57,9 @@ export default function Projects() {
                   {p.stack.map(s => <span key={s}>{s}</span>)}
                 </div>
                 <div className="project-links">
-                  {p.live && <a className="btn btn-primary" href={p.live} target="_blank" rel="noreferrer"><ExternalLink aria-hidden="true" />Live demo</a>}
-                  <a className="btn btn-ghost" href={p.code} target="_blank" rel="noreferrer"><Github aria-hidden="true" />Source code</a>
+                  {p.live
+                    ? <a className="btn btn-primary" href={p.live} target="_blank" rel="noreferrer"><ExternalLink aria-hidden="true" />View live site</a>
+                    : <span className="soon">Live demo coming soon</span>}
                 </div>
               </div>
             </article>

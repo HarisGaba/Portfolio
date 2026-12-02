@@ -10,7 +10,7 @@ export default function Websites() {
       <div className="wrap">
         <div className="section-head">
           <h2>Client websites</h2>
-          <p>Live sites for real businesses, built on Shopify, WordPress, React and plain HTML. Hover a preview to scroll the full page.</p>
+          <p>Live sites for real businesses, built on Shopify, WordPress, PHP and plain HTML. Hover a preview to scroll the full page.</p>
         </div>
 
         <div className="filters" role="group" aria-label="Filter websites">
@@ -31,7 +31,6 @@ export default function Websites() {
                   <p>{w.note}</p>
                 </div>
                 <div className="site-links">
-                  {w.code && <a href={w.code} target="_blank" rel="noreferrer">Code</a>}
                   <a href={w.url} target="_blank" rel="noreferrer">Visit</a>
                 </div>
               </div>
