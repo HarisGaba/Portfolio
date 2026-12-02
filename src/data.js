@@ -72,9 +72,26 @@ export const featured = [
       { title: 'Admin panel', items: ['Vehicles', 'Sales & service orders', 'Billing & invoices', 'Customers & employees'] },
     ],
   },
+  {
+    id: 'penpaper',
+    name: 'Pen & Paper',
+    kind: 'Stationery e-commerce store with admin panel',
+    stack: ['PHP', 'MySQL', 'JavaScript', 'Bootstrap', 'HTML5', 'CSS3'],
+    summary:
+      'An online store for stationery and office supplies, with a customer storefront and a separate admin panel to run the shop.',
+    points: [
+      'Customers browse by category, add to cart, check out and track their orders',
+      'Customer accounts with registration, login, profile and product reviews',
+      'Admin panel for products, categories, orders and customer reviews',
+      'Employee accounts with their own order and profile pages',
+    ],
+    live: 'https://pen-paper-project.freedev.app/',
+    code: GH + 'e-project-2nd-semester',
+    img: '/assets/pen-paper-website.jpg',
+  },
 ]
 
-export const siteFilters = ['All', 'Shopify & WordPress', 'HTML & CSS', 'PHP & MySQL']
+export const siteFilters = ['All', 'Shopify & WordPress', 'HTML & CSS']
 
 export const websites = [
   { name: 'Bait Al Misk', type: 'Shopify & WordPress', note: 'Shopify fragrance store', url: 'https://baitalmisk.com/', img: '/assets/baitalmisk.jpg' },
@@ -83,8 +100,6 @@ export const websites = [
   { name: 'All Season Driving School', type: 'HTML & CSS', note: 'Lead generation site', url: 'https://allseasondrivingschool.ca/', img: '/assets/allseason.jpg' },
   { name: 'Hilton Printers', type: 'HTML & CSS', note: 'Printing company site', url: 'https://hiltonprinters.com/', img: '/assets/hiltonprinters.jpg' },
   { name: 'Appsware Technologies', type: 'HTML & CSS', note: 'App studio company site', url: 'https://appswaretech.com/', img: '/assets/appswaretech.jpg' },
-  { name: 'Pen & Paper store', type: 'PHP & MySQL', note: 'Stationery e-commerce', url: 'https://penandpaper.freehosting.dev/index.php', code: GH + 'e-project-2nd-semester', img: '/assets/pen-paper-website.jpg' },
-  { name: 'Pen & Paper admin', type: 'PHP & MySQL', note: 'Orders, products, staff', url: 'https://penandpaper.freehosting.dev/index.php', code: GH + 'e-project-2nd-semester', img: '/assets/pen-paper-admin.jpg' },
 ]
 
 export const skills = [
