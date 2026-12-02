@@ -2,7 +2,7 @@ import { useState, useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 
 const groups = [
-  { label:'Web Development', focus:'Core stack', skills:['HTML5','CSS3','JavaScript','React','Tailwind CSS','ASP.NET Core','C#','Laravel','SQL Server','Entity Framework Core'], icon:'💻' },
+  { label:'Web Development', focus:'Core stack', skills:['HTML5','CSS3','JavaScript','React','Tailwind CSS','Node.js','Express','MongoDB','ASP.NET Core MVC','C#','Entity Framework Core','SQL Server','PHP','MySQL'], icon:'💻' },
   { label:'CMS & E-Commerce', focus:'Storefronts', skills:['WordPress','Elementor','Shopify','Shopify Theme Customization','E-Commerce Development'], icon:'🛒' },
   { label:'App Store Optimization', focus:'Growth', skills:['Keyword Research','App Metadata Optimization','Competitor Research','App Performance Analysis'], icon:'📈' },
   { label:'Mobile Development', focus:'Apps', skills:['React Native','Flutter','AI-Assisted Development','Mobile UI Design'], icon:'📱' },
