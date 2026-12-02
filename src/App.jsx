@@ -1,27 +1,31 @@
-import Navbar from './components/Navbar'
+import Nav from './components/Nav'
 import Hero from './components/Hero'
-import About from './components/About'
-import Skills from './components/Skills'
-import Experience from './components/Experience'
 import Projects from './components/Projects'
-import Education from './components/Education'
+import Websites from './components/Websites'
+import Skills from './components/Skills'
+import Background from './components/Background'
 import Contact from './components/Contact'
-import Footer from './components/Footer'
-import ScrollProgress from './components/ScrollProgress'
+import { profile } from './data'
 
 export default function App() {
   return (
-    <div style={{ background: '#f8f9fc', minHeight: '100vh' }}>
-      <ScrollProgress />
-      <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Experience />
-      <Projects />
-      <Education />
-      <Contact />
-      <Footer />
-    </div>
+    <>
+      <a href="#projects" className="sr-skip" style={{ position: 'absolute', left: -9999 }}>Skip to projects</a>
+      <Nav />
+      <main>
+        <Hero />
+        <Projects />
+        <Websites />
+        <Skills />
+        <Background />
+        <Contact />
+      </main>
+      <footer className="footer">
+        <div className="wrap">
+          <span>© {new Date().getFullYear()} {profile.name}</span>
+          <a href="#top">Back to top</a>
+        </div>
+      </footer>
+    </>
   )
 }
