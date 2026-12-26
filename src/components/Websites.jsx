@@ -10,7 +10,7 @@ export default function Websites() {
       <div className="wrap">
         <div className="section-head">
           <h2>Client websites</h2>
-          <p>Live sites for real businesses, built on Shopify, WordPress and plain HTML. Hover a preview to scroll the full page.</p>
+          <p>Live sites for real businesses, built on Shopify, WordPress, PHP and plain HTML. Hover a preview to scroll the full page.</p>
         </div>
 
         <div className="filters" role="group" aria-label="Filter websites">
