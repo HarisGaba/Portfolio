@@ -22,7 +22,7 @@ export default function Home() {
 
       <section className="section wrap" id="projects">
         <div className="head" data-rise>
-          <h2>Four systems, built end to end</h2>
+          <h2>Five systems, built end to end</h2>
           <p>From the database to the screens people use every day.</p>
         </div>
         <div className="deck">

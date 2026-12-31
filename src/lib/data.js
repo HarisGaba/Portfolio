@@ -111,6 +111,39 @@ export const featured = [
     code: GH + 'e-project-2nd-semester',
     img: '/assets/pen-paper-website.webp',
   },
+  {
+    id: 'rashanmart',
+    slug: 'rashanmart-grocery-order-portal',
+    seoTitle: 'RashanMart: Grocery Order Portal with POS',
+    seoDescription:
+      'RashanMart is a grocery order portal for a Karachi supplier, built in React and Supabase with an admin panel, PDF invoices, stock reports and a POS.',
+    name: 'RashanMart',
+    kind: 'Grocery order portal with admin panel and POS',
+    stack: ['React', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind CSS', 'Vite'],
+    summary:
+      'An ordering system for a grocery supplier in Jodia Bazaar, Karachi. Customers order online, and the shop runs its orders, stock and sales from one place.',
+    points: [
+      'Customers order rice, pulses, spices and more by weight or piece, in English or Urdu',
+      'Delivery details with location sharing, and an app that installs on the phone',
+      'Admin panel to price orders and save, print or share PDF invoices',
+      'Point of sale with daily sales totals, item rates and commission',
+      'Stock, customer and purchase reports, with page permissions for each staff member',
+    ],
+    live: 'https://rashanmart.com/',
+    img: '/assets/rashanmart.webp',
+    more: {
+      title: 'Behind the counter',
+      img: '/assets/rashanmart-pos.webp',
+      url: 'https://rashanmart.com/pos',
+      alt: 'RashanMart point of sale: Total Summary page with customers, sales, cash and balance',
+    },
+    map: [
+      { title: 'Customer', items: ['Browse the product list', 'Place an order', 'Share location'] },
+      { title: 'Admin panel', items: ['Orders & pricing', 'PDF invoices', 'Product catalogue', 'Customers'] },
+      { title: 'Point of sale', items: ['Billing', 'Item rates', 'Total summary', 'Commission'] },
+      { title: 'Reports', items: ['Daily expenses', 'Stock', 'Customer ledger', 'Purchases'] },
+    ],
+  },
 ]
 
 export const websites = [

@@ -77,8 +77,10 @@ h2 { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 700; }
 .panel h3 { font-size: clamp(2.1rem, 3.8vw, 3.2rem); font-weight: 700; margin: .5rem 0 1rem; }
 .uses { font-size: 15px; font-weight: 600; margin-top: 1rem; }
 .panel .btn { background: var(--fg); color: var(--bg); }
-.panel:nth-child(4) .btn { color: #fff; }
+.panel:nth-child(5) { --bg: var(--coral); --fg: var(--navy); }
+.panel:nth-child(n+4) .btn { color: #fff; }
 .panel .btn:hover { background: var(--coral); color: var(--navy); }
+.panel:nth-child(5) .btn:hover { background: #fff; color: var(--navy); }
 .panel-art { padding: clamp(1.25rem, 3vw, 2.75rem) 0 0 0; display: flex; }
 .panel-art .shot { flex: 1; min-height: 300px; border-radius: 14px 0 0; }
 .panel-art .sysmap { align-self: center; padding: 0 2.5rem 2.5rem 0; width: 100%; }
@@ -135,6 +137,9 @@ h2 { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 700; }
 .case h1 { font-size: clamp(2.7rem, 6vw, 5rem); font-weight: 800; letter-spacing: -.045em; margin-top: .5rem; }
 .case-art { background: #cfe0f5; border-radius: 28px; padding: clamp(1.25rem, 5vw, 4rem); margin-bottom: 4rem; }
 .case-art .shot { aspect-ratio: 16 / 10; }
+.case-art .shot-wide { aspect-ratio: 1365 / 672; }
+.case-more { padding-top: 3.5rem; }
+.case-more h2 { margin-bottom: 1.75rem; }
 .case .row h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .next { display: block; background: var(--navy); color: #fff; border-radius: 28px; padding: clamp(1.75rem, 4vw, 3rem); margin-top: 2rem; transition: background .3s, color .3s; }
 .next strong { display: flex; justify-content: space-between; align-items: center; font-size: clamp(1.8rem, 4.5vw, 3.4rem); letter-spacing: -.03em; line-height: 1.2; }
@@ -167,7 +172,7 @@ h2 { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 /* Panels stack like cards only where a whole panel fits on screen */
-@media (min-width: 901px) and (min-height: 660px) {
+@media (min-width: 901px) and (min-height: 680px) {
   .panel { position: sticky; top: calc(88px + var(--i) * 12px); height: 530px; box-shadow: 0 -14px 40px -24px #0b1f4b66; }
 }
 @media (max-width: 900px) {
