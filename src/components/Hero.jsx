@@ -1,51 +1,47 @@
-import { Mail, Download } from 'lucide-react'
-import { Github, Linkedin } from './BrandIcons'
-import { profile } from '../data'
-import Frame from './Frame'
+'use client'
+
+import { useRef } from 'react'
+import Image from 'next/image'
+import { profile } from '@/lib/data'
+import Shot from './Shot'
+import { ArrowDown, ArrowUpRight } from './Icons'
 
 export default function Hero() {
-  return (
-    <section className="hero" id="top">
-      <div className="wrap hero-grid">
-        <div>
-          <div className="hero-id reveal">
-            <img className="hero-photo" src="/assets/haris.jpg" alt="Haris Fahim Gaba" width="88" height="88" />
-            <p className="status"><i aria-hidden="true" />Open to full-time roles and freelance work</p>
-          </div>
-          <h1 className="reveal">Haris<br />Fahim Gaba</h1>
-          <p className="hero-lede reveal">
-            <strong>Full-stack developer in Karachi.</strong> I build MERN and ASP.NET Core
-            web applications and online stores, and I run social media pages for brands.
-          </p>
-          <div className="hero-actions reveal">
-            <a href="#projects" className="btn btn-primary">View my projects</a>
-            <a href={profile.resume} download className="btn btn-ghost"><Download aria-hidden="true" />Download resume</a>
-          </div>
-          <div className="hero-contacts reveal">
-            <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github /></a>
-            <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin /></a>
-            <a href={`mailto:${profile.email}`} aria-label="Email"><Mail /></a>
-          </div>
-        </div>
+  const stage = useRef(null)
+  const tilt = e => {
+    if (e.pointerType !== 'mouse') return
+    stage.current.style.setProperty('--px', (e.clientX / innerWidth - 0.5).toFixed(3))
+    stage.current.style.setProperty('--py', (e.clientY / innerHeight - 0.5).toFixed(3))
+  }
 
-        <figure className="hero-visual reveal">
-          <div className="stackshots">
-            <div className="stack-back">
-              <Frame url="baitalmisk.com">
-                <div className="frame-shot"><img src="/assets/baitalmisk.jpg" alt="Bait Al Misk Shopify store" /></div>
-              </Frame>
-            </div>
-            <div className="stack-front">
-              <Frame url="smartsociety.runasp.net">
-                <div className="frame-shot"><img src="/assets/smartsociety-dashboard.jpg" alt="SmartSociety admin dashboard" /></div>
-              </Frame>
-            </div>
+  return (
+    <section className="hero" id="home" onPointerMove={tilt}>
+      <div className="hero-meta mono">
+        <span>{profile.location}</span>
+        <span className="live">Open to work · Full-time / Freelance</span>
+      </div>
+      <h1 className="hero-name">Haris <span className="sr-only">Fahim </span>Gaba</h1>
+      <div className="hero-stage" ref={stage}>
+        {profile.portrait ? (
+          <Image className="hero-portrait" src={profile.portrait} alt={profile.name} width={900} height={1200} preload />
+        ) : (
+          <div className="hero-screens">
+            <Shot className="screen-back" src="/assets/baitalmisk.webp" url="baitalmisk.com" alt="Bait Al Misk, a Shopify fragrance store built by Haris Gaba" sizes="(max-width: 760px) 40vw, 20vw" eager />
+            <Shot className="screen-front" src="/assets/smartsociety-dashboard.webp" url="smartsociety.runasp.net" alt="SmartSociety admin dashboard, an ASP.NET Core app built by Haris Gaba" sizes="(max-width: 760px) 80vw, 38vw" preload />
           </div>
-          <figcaption className="hero-caption">
-            <span>Recent work: <b>SmartSociety</b> and <b>Bait Al Misk</b></span>
-            <a className="text-link" href="#smartsociety">See projects</a>
-          </figcaption>
-        </figure>
+        )}
+      </div>
+      <div className="hero-bottom">
+        <div>
+          <p className="mono">Full-stack developer</p>
+          <p className="hero-lede">MERN and ASP.NET Core web apps, online stores and business websites.</p>
+        </div>
+        <div className="hero-links mono">
+          <a href="#projects">Selected work <ArrowDown size={13} /></a>
+          {profile.resume
+            ? <a href={profile.resume} download>Résumé <ArrowUpRight size={13} /></a>
+            : <a href={profile.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13} /></a>}
+        </div>
       </div>
     </section>
   )
