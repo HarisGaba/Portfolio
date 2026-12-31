@@ -1,7 +1,7 @@
 import { profile, featured, websites, services, skills } from './data'
 
 // Set NEXT_PUBLIC_SITE_URL in Vercel when a custom domain is connected.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://portfolio-763t-eight.vercel.app').replace(/\/$/, '')
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://harisgaba.vercel.app').replace(/\/$/, '')
 
 export const SITE_TITLE = 'Haris Fahim Gaba | Full-Stack Developer in Karachi'
 export const SITE_DESCRIPTION =
