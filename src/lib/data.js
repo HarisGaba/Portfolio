@@ -8,9 +8,6 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/haris-gaba-106347359/',
   github: 'https://github.com/HarisGaba',
   photo: '/assets/haris.jpg',
-  // Optional transparent PNG/WebP cutout, at least 1200px tall. When set, it
-  // replaces the project screens in front of the name in the hero.
-  portrait: null,
   // The current PDF still contains unfilled "[Insert: ...]" template notes.
   // Replace public/assets/Haris-Fahim-Gaba-Resume.pdf, then set this to its path
   // and every "Resume" link comes back.

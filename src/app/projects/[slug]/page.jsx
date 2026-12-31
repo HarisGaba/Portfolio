@@ -28,49 +28,26 @@ export default async function ProjectPage({ params }) {
   const next = featured[(featured.indexOf(p) + 1) % featured.length]
 
   return (
-    <article className="case">
+    <article className="case wrap">
       <JsonLd data={projectSchema(p)} />
-      <header className="wrap case-head">
-        <nav aria-label="Breadcrumb"><Link className="mono back" href="/#projects"><ArrowLeft size={13} /> All projects</Link></nav>
-        <h1 className="case-title">{p.name}</h1>
-        <div className="split">
-          <p className="mono">{p.kind}</p>
-          <div>
-            <p className="case-lead">{p.summary}</p>
-            <div className="case-actions">
-              {p.live && <a className="btn btn-light" href={p.live} target="_blank" rel="noreferrer">View live site <ArrowUpRight size={14} /></a>}
-              <a className="btn btn-line" href={p.code} target="_blank" rel="noreferrer"><Github /> Source code</a>
-            </div>
+      <nav aria-label="Breadcrumb"><Link className="link" href="/#projects"><ArrowLeft /> All projects</Link></nav>
+      <header className="case-head">
+        <div><p className="kind">{p.kind}</p><h1>{p.name}</h1></div>
+        <div>
+          <p className="lead">{p.summary}</p>
+          <div className="actions">
+            {p.live && <a className="btn" href={p.live} target="_blank" rel="noreferrer">View live site <ArrowUpRight /></a>}
+            <a className="btn btn-line" href={p.code} target="_blank" rel="noreferrer"><Github /> Source code</a>
           </div>
         </div>
       </header>
-
-      {p.img && (
-        <div className="wrap case-shot" data-stretch>
-          <Shot src={p.img} url={p.live} alt={`${p.name}, ${p.kind.toLowerCase()}: home page`} sizes="(max-width: 1240px) 94vw, 1160px" preload />
-        </div>
-      )}
-
-      <section className="section wrap split">
-        <h2 className="title" data-enter>What it <em>does.</em></h2>
-        <ol className="feature-list">{p.points.map((x, i) => <li key={x} data-enter><span className="mono">0{i + 1}</span>{x}</li>)}</ol>
-      </section>
-
-      {p.map && (
-        <section className="section wrap ruled">
-          <h2 className="title" data-enter>Who uses <em>which part.</em></h2>
-          <div data-zoom><SystemMap map={p.map} /></div>
-        </section>
-      )}
-
-      <section className="section wrap ruled split">
-        <h2 className="title" data-enter>Built <em>with.</em></h2>
-        <ul className="chips" data-enter>{p.stack.map(s => <li key={s}>{s}</li>)}</ul>
-      </section>
-
-      <Link className="case-next" href={projectPath(next)}>
-        <span className="wrap"><span className="mono">Next project</span><strong>{next.name} <ArrowRight size={40} /></strong></span>
-      </Link>
+      <div className="case-art">
+        {p.img ? <Shot src={p.img} url={p.live} alt={`${p.name}, ${p.kind.toLowerCase()}: home page`} sizes="(max-width: 1240px) 92vw, 1100px" preload /> : <SystemMap map={p.map} />}
+      </div>
+      <section className="row"><h2>What it does</h2><ul className="ticks big">{p.points.map(x => <li key={x}>{x}</li>)}</ul></section>
+      {p.img && p.map && <section className="row"><h2>Who uses which part</h2><SystemMap map={p.map} /></section>}
+      <section className="row"><h2>Built with</h2><p className="lead">{p.stack.join(', ')}</p></section>
+      <Link className="next" href={projectPath(next)}><span>Next project</span><strong>{next.name} <ArrowRight size={36} /></strong></Link>
     </article>
   )
 }

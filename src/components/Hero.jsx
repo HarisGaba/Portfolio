@@ -1,46 +1,26 @@
-'use client'
-
-import { useRef } from 'react'
 import Image from 'next/image'
 import { profile } from '@/lib/data'
+import Ribbon from './Ribbon'
 import Shot from './Shot'
-import { ArrowDown, ArrowUpRight } from './Icons'
+import { ArrowDown } from './Icons'
 
 export default function Hero() {
-  const stage = useRef(null)
-  const tilt = e => {
-    if (e.pointerType !== 'mouse') return
-    stage.current.style.setProperty('--px', (e.clientX / innerWidth - 0.5).toFixed(3))
-    stage.current.style.setProperty('--py', (e.clientY / innerHeight - 0.5).toFixed(3))
-  }
-
   return (
-    <section className="hero" id="home" onPointerMove={tilt}>
-      <div className="hero-meta mono">
-        <span>{profile.location}</span>
-        <span className="live">Open to work · Full-time / Freelance</span>
-      </div>
-      <h1 className="hero-name">Haris <span className="sr-only">Fahim </span>Gaba</h1>
-      <div className="hero-stage" ref={stage}>
-        {profile.portrait ? (
-          <Image className="hero-portrait" src={profile.portrait} alt={profile.name} width={900} height={1200} preload />
-        ) : (
-          <div className="hero-screens">
-            <Shot className="screen-back" src="/assets/baitalmisk.webp" url="baitalmisk.com" alt="Bait Al Misk, a Shopify fragrance store built by Haris Gaba" sizes="(max-width: 760px) 40vw, 20vw" eager />
-            <Shot className="screen-front" src="/assets/smartsociety-dashboard.webp" url="smartsociety.runasp.net" alt="SmartSociety admin dashboard, an ASP.NET Core app built by Haris Gaba" sizes="(max-width: 760px) 80vw, 38vw" preload />
+    <section className="hero">
+      <Ribbon className="hero-ribbon" viewBox="0 0 1440 800" dot={[700, 660]}
+        d="M700 660 H860 C1010 660 1010 520 900 440 S720 220 900 150 S1200 210 1290 330 S1400 560 1560 480 S1760 330 2300 400" />
+      <div className="wrap hero-grid">
+        <div className="hero-copy">
+          <div className="hero-id"><Image src={profile.photo} alt="Haris Fahim Gaba" width={64} height={64} /><p>Open to full-time roles<br />and freelance work</p></div>
+          <h1><span><span>Haris</span></span><span><span>Fahim Gaba</span></span></h1>
+          <p className="hero-lede">Full-stack developer in Karachi. I build web applications in MERN and ASP.NET Core, and online stores on Shopify and WordPress.</p>
+          <div className="actions">
+            <a className="btn" href="#projects">See my projects <ArrowDown /></a>
+            {profile.resume ? <a className="btn btn-line" href={profile.resume} download>Download résumé</a> : <a className="btn btn-line" href="#contact">Contact me</a>}
           </div>
-        )}
-      </div>
-      <div className="hero-bottom">
-        <div>
-          <p className="mono">Full-stack developer</p>
-          <p className="hero-lede">MERN and ASP.NET Core web apps, online stores and business websites.</p>
         </div>
-        <div className="hero-links mono">
-          <a href="#projects">Selected work <ArrowDown size={13} /></a>
-          {profile.resume
-            ? <a href={profile.resume} download>Résumé <ArrowUpRight size={13} /></a>
-            : <a href={profile.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13} /></a>}
+        <div className="hero-art">
+          <Shot src="/assets/smartsociety-dashboard.webp" url="smartsociety.runasp.net" alt="SmartSociety admin dashboard, an ASP.NET Core app built by Haris Gaba" sizes="(max-width: 900px) 92vw, 46vw" preload />
         </div>
       </div>
     </section>

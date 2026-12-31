@@ -18,7 +18,7 @@ npm run dev
 | `NEXT_PUBLIC_SITE_URL` | Set when a custom domain is connected; used in canonical URLs, sitemap and social images |
 | `GOOGLE_SITE_VERIFICATION` | Google Search Console verification code |
 
-## Resume and portrait
+## Resume and photo
 
 - Replace `public/assets/Haris-Fahim-Gaba-Resume.pdf`, then set `resume` in `src/lib/data.js` to `'/assets/Haris-Fahim-Gaba-Resume.pdf'`.
-- Put a transparent portrait cutout (1200px tall or more) in `public/assets/` and set `portrait` to its path to use it in the hero.
+- Replace `public/assets/haris.jpg` with a larger square photo (400px or more) for a sharper hero portrait.
