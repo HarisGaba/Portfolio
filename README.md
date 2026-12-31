@@ -20,5 +20,5 @@ npm run dev
 
 ## Resume and photo
 
-- Replace `public/assets/Haris-Fahim-Gaba-Resume.pdf`, then set `resume` in `src/lib/data.js` to `'/assets/Haris-Fahim-Gaba-Resume.pdf'`.
+- Replace `public/assets/Haris-Fahim-Gaba-Resume.pdf` with the same file name to update the resume.
 - Replace `public/assets/haris.jpg` with a larger square photo (400px or more) for a sharper hero portrait.

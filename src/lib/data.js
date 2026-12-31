@@ -8,10 +8,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/haris-gaba-106347359/',
   github: 'https://github.com/HarisGaba',
   photo: '/assets/haris.jpg',
-  // The current PDF still contains unfilled "[Insert: ...]" template notes.
-  // Replace public/assets/Haris-Fahim-Gaba-Resume.pdf, then set this to its path
-  // and every "Resume" link comes back.
-  resume: null,
+  resume: '/assets/Haris-Fahim-Gaba-Resume.pdf',
 }
 
 export const about = {
@@ -147,15 +144,28 @@ export const services = [
 ]
 
 export const skills = [
-  { group: 'Frontend', note: 'The screens people use: responsive, clear and quick to load.', items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap'] },
+  { group: 'Frontend', note: 'The screens people use: responsive, clear and quick to load.', items: ['React', 'Next.js', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap'] },
   { group: 'Backend', note: 'The logic behind them: logins, roles, orders, bills and APIs.', items: ['ASP.NET Core MVC', 'C#', 'Node.js', 'Express', 'PHP', 'REST APIs'] },
   { group: 'Data', note: 'Relational and document databases, modelled around the business.', items: ['SQL Server', 'Entity Framework Core', 'MongoDB', 'Mongoose', 'MySQL'] },
   { group: 'CMS & e-commerce', note: 'Stores and sites that owners can update themselves.', items: ['WordPress', 'Elementor', 'Shopify', 'Shopify theme customization'] },
-  { group: 'Tools', note: 'What I use to write, version, debug and ship the work.', items: ['Git & GitHub', 'Visual Studio', 'VS Code', 'Vercel', 'AI-assisted debugging'] },
-  { group: 'Beyond code', note: 'Getting the finished product found, from app stores to social pages.', items: ['App Store Optimization', 'Keyword research', 'Digital marketing', 'Social media management', 'Reel and video editing', 'Graphic design'] },
+  { group: 'Tools', note: 'What I use to write, version, debug and ship the work.', items: ['Git & GitHub', 'Visual Studio', 'VS Code', 'Vercel', 'MonsterASP', 'UptimeRobot', 'Claude Code', 'AI-assisted debugging'] },
+  { group: 'Beyond code', note: 'Getting the finished product found, from app stores to social pages.', items: ['App Store Optimization', 'Keyword research', 'SEO', 'Digital marketing', 'Social media management', 'Reel and video editing', 'AI image and video generation', 'Graphic design'] },
 ]
 
 export const experience = [
+  {
+    title: 'Freelance Full-Stack Web Developer',
+    org: 'Self-employed',
+    when: 'Ongoing',
+    where: 'Remote',
+    points: [
+      'Built a customer order portal for a grocery and ration supplier, with online ordering, an admin panel and a point-of-sale system.',
+      'Developing a business website for Gaba National in Next.js, deployed on Vercel.',
+      'Redesigned and launched hiltonprinters.com for a Karachi printing and packaging company, with on-page SEO.',
+      'Built and customized WordPress and Shopify sites for small businesses.',
+      'Created AI-generated promotional reels and social media videos for retail clients.',
+    ],
+  },
   {
     title: 'Junior ASO Manager',
     org: 'Appsware Technologies',
@@ -170,7 +180,7 @@ export const experience = [
 ]
 
 export const education = [
-  { title: 'ACCP (AI), Diploma in Computer Programming', org: 'Aptech Learning', when: 'In progress, 4th semester' },
+  { title: 'ACCP (AI), Diploma in Computer Programming', org: 'Aptech Learning', when: 'In progress, 5th semester' },
   { title: 'Intermediate', org: 'Government Degree Boys College Gulzar-e-Hijri', when: 'Completed' },
   { title: 'Matriculation', org: 'The Smart School', when: 'Completed' },
 ]

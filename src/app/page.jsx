@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import Ribbon from '@/components/Ribbon'
 import Shot from '@/components/Shot'
 import SystemMap from '@/components/SystemMap'
-import { ArrowRight, ArrowUpRight, Github, Linkedin } from '@/components/Icons'
+import { ArrowRight, ArrowUpRight, Doc, Github, Linkedin } from '@/components/Icons'
 import { about, certifications, education, experience, featured, profile, services, skills, websites } from '@/lib/data'
 import { SITE_DESCRIPTION, SITE_TITLE, homeSchema, projectPath } from '@/lib/seo'
 
@@ -114,6 +114,7 @@ export default function Home() {
           <div className="mail"><a href={`mailto:${profile.email}`}>{profile.email}</a><CopyButton value={profile.email} label="email address" /></div>
           <ul>
             <li><a href={profile.phoneHref}>{profile.phone}</a></li>
+            {profile.resume && <li><a href={profile.resume} download><Doc /> Résumé (PDF)</a></li>}
             <li><a href={profile.linkedin} target="_blank" rel="me noreferrer"><Linkedin /> LinkedIn</a></li>
             <li><a href={profile.github} target="_blank" rel="me noreferrer"><Github /> GitHub</a></li>
           </ul>
